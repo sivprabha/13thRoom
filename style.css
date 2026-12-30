@@ -16,7 +16,7 @@ body {
             rgba(0,0,0,0.3),
             rgba(0,0,0,0.85)
         ),
-        url("images/mansion.jpg");
+        url("mansion.jpg");
 
     background-size: cover;
     background-position: center;
@@ -91,7 +91,7 @@ button:hover {
         rgba(0,0,0,0.6),
         rgba(0,0,0,0.9)
     ),
-    url("images/hall.jpg");
+    url("hall.jpg");
 
     background-size: cover;
     background-position: center;
@@ -139,7 +139,7 @@ h2 {
             rgba(0,0,0,0.4),
             rgba(0,0,0,0.7)
         ),
-        url("images/library.jpg");
+        url("library.jpg");
 
     background-size: cover;
     background-position: center;
@@ -253,7 +253,7 @@ input {
     background:
         linear-gradient(rgba(0,0,0,0.4),
         rgba(0,0,0,0.7)),
-        url("images/study.jpg");
+        url("study.jpg");
 
     background-size: cover;
     background-position: center;

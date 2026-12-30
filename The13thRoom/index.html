@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>The 13th Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="landing">
+
+        <div class="content">
+            <p class="tagline">A DETECTIVE MYSTERY</p>
+
+            <h1>THE 13TH ROOM</h1>
+
+            <p class="subtitle">
+                Some doors should never be opened.
+            </p>
+
+            <button onclick="enterMansion()">
+                Enter the Mansion
+            </button>
+        </div>
+        </div>
+        <div id="mansion" class="hidden">
+
+    <h2>Choose Your Room</h2>
+
+    <div class="rooms">
+
+        <div class="room" onclick="openRoom('Library')">
+            📚 Library
+        </div>
+
+        <div class="room" onclick="openRoom('Study')">
+            🕰️ Study Room
+        </div>
+
+        <div class="room" onclick="openRoom('Gallery')">
+            🖼️ Art Gallery
+        </div>
+
+    </div>
+
+    <p id="message"></p>
+
+</div>
+
+  <div id="library" class="hidden">
+
+    <h2>The Library</h2>
+    <div class="timeline">
+
+    <button onclick="showPast()">PAST</button>
+
+    <button onclick="showPresent()">PRESENT</button>
+
+</div>
+
+<p id="timelineMessage">
+    You are in the present timeline.
+</p>
+
+    <p>Explore the room and find hidden clues.</p>
+
+    <div class="clues">
+
+        <button onclick="findClue()">
+            📖 Old Book
+        </button>
+
+        <button onclick="findKey()">
+            🔑 Golden Key
+        </button>
+
+    </div>
+
+    <p id="clueMessage"></p>
+    <div class="puzzle">
+
+    <h3>Unlock the Secret</h3>
+
+    <input type="text" id="password"
+           placeholder="Enter password">
+
+    <button onclick="checkPassword()">
+        Unlock
+    </button>
+
+    <p id="result"></p>
+    <button id="unlockRoom" class="hidden"
+    onclick="enterRoom13()">
+    Enter the 13th Room
+</button>
+
+</div>
+
+    <button onclick="backToHall()">
+        ← Back to Hall
+    </button>
+
+</div>
+<div id="room13" class="hidden">
+
+    <h2>THE 13TH ROOM</h2>
+    <p>You have entered the room that time forgot.</p>
+
+    <button id="mysteryClock"
+        onclick="activateClock()"
+        aria-label="Activate the mysterious clock">
+    </button>
+
+    <p id="finalMessage"></p>
+
+    <button onclick="backToHall()">← Back to Hall</button>
+
+</div>
+<div id="study" class="hidden">
+
+    <h2>The Study Room</h2>
+
+    <p>Someone left something behind...</p>
+
+    <div class="studyClues">
+
+        <button onclick="readDiary()">
+            📖 Old Diary
+        </button>
+
+        <button onclick="viewPhoto()">
+            🖼️ Old Photograph
+        </button>
+
+    </div>
+
+    <p id="studyMessage"></p>
+
+    <button onclick="backToHall()">
+        ← Back to Hall
+    </button>
+
+</div>
+    <script src="script.js"></script>
+
+</body>
+</html>
